@@ -1,5 +1,5 @@
 // Curate the Night: offline copy (scripts/public.mjs)
-const CACHE = 'ctn-1797942029483';
+const CACHE = 'ctn-1797948270804';
 const SHELL = ['./', 'manifest.webmanifest', 'icon-192.png', 'apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
